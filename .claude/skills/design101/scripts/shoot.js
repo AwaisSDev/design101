@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* shoot.js: screenshot a build for the Haze audit.
+/* shoot.js: screenshot a build for the Design 101 audit.
  *
  *   node shoot.js <index.html | http://url> [outDir] [--states=empty,loading,error,signature]
  *

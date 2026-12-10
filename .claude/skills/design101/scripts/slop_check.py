@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""slop_check.py: scan built UI code for AI-slop tells and for the Haze hard rules.
+"""slop_check.py: scan built UI code for AI-slop tells and for the Design 101 hard rules.
 
 Usage:
     python3 slop_check.py <file-or-dir> [more paths] [--strict] [--json]

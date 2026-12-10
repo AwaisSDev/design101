@@ -25,7 +25,7 @@ For each build:
 
 - **Grotesk / UI sans:** Hanken Grotesk, Schibsted Grotesk, Onest, Figtree, Manrope, Albert Sans, Familjen Grotesk, Instrument Sans, Host Grotesk, Funnel Sans, Gantari, Public Sans, Geist (sparingly), General Sans / Switzer / Supreme (Fontshare)
 - **Display sans:** Funnel Display, Bricolage Grotesque, Archivo (wide/expanded axes), Anton (caps only), Big Shoulders Display, Unbounded (sparingly), Familjen Grotesk 700
-- **Text and display serif:** Newsreader, Source Serif 4, Libre Caslon Text and Display, Literata, Spectral, Crimson Pro, Young Serif, Gloock, EB Garamond, Cormorant Garamond, Bodoni Moda (fashion and luxury), Instrument Serif (sparingly). Load upright styles only: Haze never sets italic text (hard rule 5)
+- **Text and display serif:** Newsreader, Source Serif 4, Libre Caslon Text and Display, Literata, Spectral, Crimson Pro, Young Serif, Gloock, EB Garamond, Cormorant Garamond, Bodoni Moda (fashion and luxury), Instrument Serif (sparingly). Load upright styles only: Design 101 never sets italic text (hard rule 5)
 - **Mono (opt-in only):** JetBrains Mono, IBM Plex Mono, Martian Mono, Fragment Mono, Commit Mono, Spline Sans Mono. Use only when the user explicitly asks for a monospace / terminal / technical type look, or for real code blocks and keyboard shortcuts.
 - **Pixel / bitmap (opt-in only, same rule):** Pixelify Sans, Silkscreen, VT323, Jersey 10, Micro 5, Departure Mono (self-hosted)
 - **Native iOS:** SF Pro / SF Pro Rounded / New York (system). This is the right choice for real iOS apps.

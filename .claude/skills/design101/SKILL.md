@@ -1,11 +1,11 @@
 ---
-name: haze
-description: Haze is a design system and build workflow for websites, landing pages, web apps, dashboards and mobile (iOS) app screens that look hand-designed by a top product designer and never like AI slop. Use it whenever the user asks to design, build, redesign or restyle any UI, page, site, app screen, component, onboarding, pricing page, dashboard or prototype, even if they just say "make me a site for X" or "build an app for Y". It asks option-based questions to pin down exactly what is being built, picks one of ten reference-derived visual directions, builds with squircles and a single icon set (never emoji, never pink/purple/glitch, never status dots or monospace labels, never italic text), then audits and auto-fixes AI slop before handoff.
+name: design101
+description: Design 101 is a design system and build workflow for websites, landing pages, web apps, dashboards and mobile (iOS) app screens that look hand-designed by a top product designer and never like AI slop. Use it whenever the user asks to design, build, redesign or restyle any UI, page, site, app screen, component, onboarding, pricing page, dashboard or prototype, even if they just say "make me a site for X" or "build an app for Y". It asks option-based questions to pin down exactly what is being built, picks one of ten reference-derived visual directions, builds with squircles and a single icon set (never emoji, never pink/purple/glitch, never status dots or monospace labels, never italic text), then audits and auto-fixes AI slop before handoff.
 ---
 
-# Haze
+# Design 101
 
-Haze turns a vague request ("a cinema app") into a specific, finished, premium interface in one pass. It is built from 38 hand-picked designer posts (36 on X, 2 Instagram reels) (`references/sources.md`) and deep research on what makes UI look AI-generated (`references/anti-slop.md`).
+Design 101 turns a vague request ("a cinema app") into a specific, finished, premium interface in one pass. It is built from 38 hand-picked designer posts (36 on X, 2 Instagram reels) (`references/sources.md`) and deep research on what makes UI look AI-generated (`references/anti-slop.md`).
 
 Every build has three jobs:
 1. **Ask precisely**: options, not vague questions (`references/intake.md`).
@@ -22,7 +22,7 @@ Every build has three jobs:
 4. **No status dots, no monospace labels.** Never put a small colored dot in front of a label, eyebrow or status ("● NEXT UP · TONIGHT", "• Live", "● Running"). Never set labels, eyebrows, nav, buttons, captions or headlines in a monospace or pixel font, and no tiny tracked-out caps kickers. Use a sentence-case label in the UI font, a status pill with text or an icon, or nothing. Mono is allowed only for real code and keyboard shortcuts, or when the user explicitly asks for a monospace, pixel or terminal look.
 5. **No italics, ever, unless the user asks.** All text is upright (roman). Never set a word, phrase, headline, quote, testimonial, caption, brand name or label in italic or oblique, and never use the "one italic serif word inside a sans headline" trick. That applies to serif italics most of all. Don't load italic font styles (no `ital` axis in the font URL), don't write `font-style: italic`, Tailwind `italic`, `<i>` or `<em>` around text, SwiftUI `.italic()`, `FontStyle.italic`, or `fontStyle: 'italic'`. If something needs emphasis, use weight, size, color tone, a font switch for a whole line, or a physical treatment (ink ellipse, highlighter strip, label chip), with the word still upright. If you use `<em>`/`<cite>` for semantics, reset them with `em, i, cite, dfn, var, address { font-style: normal; }`. Italic is allowed only when the user explicitly asks for it.
 
-These five rules override everything else, including the user's references, the direction and any library defaults. If the user explicitly asks for one of these, say once that Haze avoids it and offer the closest allowed option. If they insist, do what they ask; it's their product.
+These five rules override everything else, including the user's references, the direction and any library defaults. If the user explicitly asks for one of these, say once that Design 101 avoids it and offer the closest allowed option. If they insist, do what they ask; it's their product.
 
 ---
 

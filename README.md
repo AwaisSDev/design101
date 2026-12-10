@@ -1,8 +1,8 @@
 # design101
 
-This repo carries **Haze**, a design skill for AI coding agents. It builds websites, landing pages, web apps, dashboards and iOS app screens that look hand-designed, not AI-generated.
+This repo carries **Design 101**, a design skill for AI coding agents. It builds websites, landing pages, web apps, dashboards and iOS app screens that look hand-designed, not AI-generated.
 
-The skill lives in [`.claude/skills/haze/`](.claude/skills/haze/SKILL.md).
+The skill lives in [`.claude/skills/design101/`](.claude/skills/design101/SKILL.md).
 
 ## Install
 
@@ -12,21 +12,21 @@ The skill lives in [`.claude/skills/haze/`](.claude/skills/haze/SKILL.md).
 
 ```bash
 # one project
-mkdir -p /path/to/project/.claude/skills && cp -r .claude/skills/haze /path/to/project/.claude/skills/
+mkdir -p /path/to/project/.claude/skills && cp -r .claude/skills/design101 /path/to/project/.claude/skills/
 
 # every project
-mkdir -p ~/.claude/skills && cp -r .claude/skills/haze ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -r .claude/skills/design101 ~/.claude/skills/
 ```
 
-**Any other agent:** point it at `.claude/skills/haze/SKILL.md` and tell it to follow that file. SKILL.md is the entry point, and it links to everything else in the folder.
+**Any other agent:** point it at `.claude/skills/design101/SKILL.md` and tell it to follow that file. SKILL.md is the entry point, and it links to everything else in the folder.
 
 ## Use
 
 Ask for the thing you want, for example:
 
-> Use the Haze skill and build me a landing page for a small coffee roaster.
+> Use the Design 101 skill and build me a landing page for a small coffee roaster.
 
-> Install the Haze skill from this repo, then design the onboarding screens for a budgeting app.
+> Install the Design 101 skill from this repo, then design the onboarding screens for a budgeting app.
 
 The skill asks a few option-based questions, writes a short brief, builds, then runs its own slop audit (`scripts/slop_check.py` and screenshots via `scripts/shoot.js`) and fixes what it finds before handing off.
 
